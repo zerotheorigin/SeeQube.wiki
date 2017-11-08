@@ -1,4 +1,4 @@
-> <section>, <article>, <nav>, <header>, <footer> and <aside>
+``<section>, <article>, <nav>, <header>, <footer> and <aside>
 ---
 
 
